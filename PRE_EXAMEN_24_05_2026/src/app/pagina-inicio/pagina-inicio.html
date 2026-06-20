@@ -1,0 +1,50 @@
+<section class="banner"
+[style.background-image]="'url(' + empresa.banner + ')'">
+
+  <div class="banner-texto">
+
+    <h2>{{empresa.nombre}}</h2>
+
+    <p>{{empresa.descripcion}}</p>
+
+  </div>
+
+</section>
+
+<section class="empresa">
+
+  <h2>¿Quiénes Somos?</h2>
+
+  <p>
+    Somos una empresa dedicada a la venta en línea de productos tecnológicos,
+    ofreciendo calidad, seguridad y confianza a nuestros clientes.
+  </p>
+
+</section>
+
+<section class="info">
+
+  <div class="card" *ngFor="let dato of informacion">
+
+    <h2>{{dato.titulo}}</h2>
+
+    <p>{{dato.descripcion}}</p>
+
+  </div>
+
+</section>
+
+<section class="contacto">
+
+  <h2>Contáctanos</h2>
+
+  <div *ngFor="let contacto of contactos">
+
+    <p>
+      {{contacto.tipo}}:
+      {{contacto.valor}}
+    </p>
+
+  </div>
+
+</section>

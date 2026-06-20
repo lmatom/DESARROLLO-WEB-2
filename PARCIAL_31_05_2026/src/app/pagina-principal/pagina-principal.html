@@ -1,0 +1,27 @@
+<div class="hero">
+  <h2>Lugares turísticos de Guatemala EXPLORA 🇬🇹</h2>
+  <p>
+    Descubre algunos de los destinos más hermosos del país: volcanes, lagos,
+    ciudades coloniales y maravillas naturales únicas en el mundo.
+  </p>
+</div>
+
+<div class="container">
+
+  <div *ngFor="let lugar of lugaresTuristicos" class="card">
+
+    <img [src]="lugar.imagen" alt="{{lugar.nombre}}">
+
+    <h3>{{lugar.nombre}}</h3>
+
+    <p><b>📍 Ubicación:</b> {{ lugar.ubicacion }}</p>
+
+    <p>{{lugar.descripcion}}</p>
+
+    <p class="rating">
+      ⭐ Calificación: {{ lugar.calificacion }}/5
+    </p>
+
+  </div>
+
+</div>

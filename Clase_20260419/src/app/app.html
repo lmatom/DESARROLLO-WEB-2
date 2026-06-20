@@ -1,0 +1,50 @@
+<h1>Hola Mundo</h1>
+<p>{{titulo}}</p>
+
+<p>-------------------------</p>
+<h2>El nombre de la persona es : {{nombre}} {{apellido}}</h2>
+
+<p>--------------------</p>
+<p>La suma de dos numeros es : {{2+2}}</p>
+
+<p>--------Duplicar----------</p>
+<p>Duplicar Numero : {{DuplicarNumero(5)}}</p>
+
+<p>----------La suma del numero----------</p>
+<p>La suma de dos numeros es : {{sumarnumeros(5,7)}}</p>
+
+
+
+<p>----------Datos de una persona----------</p>
+<p> Los datos de la persona son: {{concatenaNombres('Pedro', 'Jose', 'Lopez', 'Lopez')}} </p>
+
+<p>----------Cargar Pelicula----------</p>
+<p>Datos de la Pelicula</p>
+<p>El nombre de la pelicula es: {{pelicula.titulo}}</p>
+<p>La fecha de lanzamiento es: {{pelicula.FechaLanzamiento}}</p>
+<p>El precio es: {{pelicula.precio}}</p>
+
+<p>----------Imprimir Valores de las peliculas----------</p>
+@for(pelicula of arregloPelicula; track $index){
+    <p>El nombre de la pelicula es: {{pelicula.titulo}}</p>
+    <p>La fecha de lanzamiento es: {{pelicula.Fechalanzamiento}}</p>
+    <p>El precio es: {{pelicula.Precio}}</p>
+}
+
+<p>----------Imprimir Video Juegos----------</p>
+<div class="contenedor">
+        <p class ="titulo">Video Juegos</p>
+        @for (juego of arregloVideoJuego; track $index) 
+        {
+            <div class="card">
+                <p class= "nombre"> {{juego.titulo}}</p>
+                <p class="fecha">{{juego.Fechalanzamiento}}</p>
+                <p class="precio">El precio es: {{juego.Precio}}</p>
+                <img [src]="juego.imagen" [alt]="juego.titulo" width="200">
+            </div>
+
+        }
+</div>
+
+
+<router-outlet></router-outlet>

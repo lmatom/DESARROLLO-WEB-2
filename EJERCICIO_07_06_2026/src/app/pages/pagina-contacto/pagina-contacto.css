@@ -1,0 +1,129 @@
+/* ─── TÍTULO ─────────────────────────────────────────── */
+.titulo {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+  padding: 48px 60px;
+  text-align: center;
+}
+
+.titulo h1 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+
+.titulo p {
+  font-size: 16px;
+  color: #bfdbfe;
+  margin: 0;
+}
+
+/* ─── CONTENEDOR ─────────────────────────────────────── */
+.contenedor {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 40px 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+/* ─── GRID 2x2 ───────────────────────────────────────── */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  width: 100%;
+}
+
+/* ─── CARD ───────────────────────────────────────────── */
+.info-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 32px 28px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.14);
+  border-color: #93c5fd;
+}
+
+.info-icon {
+  font-size: 36px;
+}
+
+.info-card h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e40af;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.info-card p {
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* ─── REDES ──────────────────────────────────────────── */
+.redes-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.redes-titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.redes {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.red-btn {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.red-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.45);
+}
+
+/* ─── RESPONSIVE ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  .titulo { padding: 36px 24px; }
+  .titulo h1 { font-size: 28px; }
+  .contenedor { padding: 36px 16px 50px; }
+  .info-grid { grid-template-columns: 1fr; }
+}

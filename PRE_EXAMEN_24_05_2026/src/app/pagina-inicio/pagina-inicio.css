@@ -1,0 +1,83 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+    background-color:#121212;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.banner{
+    background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+    background-size:cover;
+    background-position:center;
+    height:400px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+
+.banner-texto{
+    background-color:rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:10px;
+}
+
+.empresa{
+    padding:50px;
+    text-align:center;
+}
+
+.info{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background-color:#f4f4f4;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.contacto{
+    background-color:#121212;
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+footer{
+    background-color:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

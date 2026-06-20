@@ -1,0 +1,8 @@
+<p>------------Nuevo Componente ---- </p>
+
+<div *ngFor="let pelicula of arreglopeliculas">
+    <img [src] = "pelicula.poster" width="169" height="250">
+    <p>El Nombre de la pelicula es: {{pelicula.titulo}}</p>
+    <p>La fecha de lanzamiento es: {{pelicula.FechaLanzamiento}}</p>
+    <p>El precio es: {{pelicula.precio | currency}}</p>
+</div>

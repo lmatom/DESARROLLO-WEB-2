@@ -1,0 +1,8 @@
+<p>listado-tecnologia works!</p>
+
+<div *ngFor="let tecnologia of arregloVideoJuego">
+    <img [src] = "tecnologia.imagen" width="169" height="250">
+    <p>El Nombre de la pelicula es: {{tecnologia.titulo}}</p>
+    <p>La fecha de lanzamiento es: {{tecnologia.Fechalanzamiento}}</p>
+    <p>El precio es: {{tecnologia.Precio | currency}}</p>
+</div>

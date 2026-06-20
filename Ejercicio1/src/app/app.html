@@ -1,0 +1,18 @@
+
+
+<div class="contenedor">
+        <p class ="titulo">TECNOLOGÍA</p>
+        @for (juego of arregloVideoJuego; track $index) 
+        {
+            <div class="card">
+                <p class= "nombre"> {{juego.titulo}}</p>
+                <p class="fecha">{{juego.Fechalanzamiento}}</p>
+                <p class="precio">El precio es: {{juego.Precio}}</p>
+                <img [src]="juego.imagen" [alt]="juego.titulo" width="200">
+            </div>
+
+        }
+</div>
+
+
+<router-outlet></router-outlet>

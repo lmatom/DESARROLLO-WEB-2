@@ -1,0 +1,43 @@
+<div class="container">
+  <h1> Aplicacion de Pokemon</h1>
+  <div class="search-container">
+    <div class="input-box">
+      <input type="text" [(ngModel)]="pokemonName" placeholder="Buscar tú Pokemon Favorito.."
+      (keyup.enter)="buscarPokemon()">
+    </div>
+
+    <button (click)="buscarPokemon()">Buscar</button>
+  </div>
+
+  <div *ngIf="loading" class="loading"> cargando Pokemon </div>
+  <div *ngIf="error" class="error"> {{error}} </div>
+
+  <div *ngIf="pokemon" class="pokemon-card">
+    <div class="image-container">
+      <img [src]="pokemon.sprites.other['official-artwork'].front_default"[alt]="pokemon.name">
+    </div>
+
+    <div class ="pokemon-info">
+      <h2>{{pokemon.name | titlecase}}</h2>
+      <p class="podemon-id"> #{{pokemon.id}}</p>
+    </div>
+
+    <div class="types">
+      <span *ngFor="let type of pokemon.types" class="type-badge"> {{type.type.name}}</span>"
+    </div>
+
+    <div class="details">
+      <div class="detail.box">
+        <h3>Altura</h3> <p>{{pokemon.height / 10}} m</p>
+      </div>
+
+      <div class="detail-box">
+        <h3>Peso</h3> <p>{{pokemon.weight / 10}} kg</p> 
+      </div>    
+    </div>
+
+    <div class="detail box">
+      <h3>Experiencias</h3> <p>{{pokemon.base_experience}} </p>
+    </div>
+
+</div>

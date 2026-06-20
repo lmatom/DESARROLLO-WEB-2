@@ -1,0 +1,53 @@
+<section class="contenedor">
+
+  <div class="titulo">
+    <h1>🔥 Ofertas Especiales</h1>
+    <p>Aprovecha los mejores descuentos en tecnología</p>
+  </div>
+
+  <div class="ofertas">
+
+    <div class="card" *ngFor="let oferta of ofertas">
+
+      <div class="img-container">
+        <img [src]="oferta.imagen" alt="producto">
+        <span class="badge">{{oferta.descuento}} OFF</span>
+      </div>
+
+      <div class="info">
+
+        <h2>{{oferta.nombre}}</h2>
+
+        <p class="descripcion">{{oferta.descripcion}}</p>
+
+        <p class="precio-anterior">
+          Antes: {{oferta.precioAnterior | currency:'GTQ'}}
+        </p>
+
+        <p class="precio-oferta">
+          Ahora: {{oferta.precioOferta | currency:'GTQ'}}
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SECCIÓN FINAL -->
+  <section class="promo-final">
+
+    <h2>🎁 Promociones especiales</h2>
+
+    <p>
+      Cada semana agregamos nuevas ofertas en productos tecnológicos.
+      Aprovecha descuentos exclusivos por tiempo limitado.
+    </p>
+
+    <p>
+      ⏳ Las promociones están sujetas a disponibilidad de inventario.
+    </p>
+
+  </section>
+
+</section>
