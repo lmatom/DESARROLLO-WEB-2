@@ -1,1 +1,35 @@
-<p>pagina-continente works!</p>
+<div class="container">
+  <h1>🌐 Filtrar por Continente</h1>
+
+  <div class="filter-box">
+    <select [(ngModel)]="continenteSeleccionado">
+      <option value="">-- Selecciona un continente --</option>
+      @for (c of continentes; track c.valor) {
+        <option [value]="c.valor">{{ c.etiqueta }}</option>
+      }
+    </select>
+    <button (click)="filtrar()">Filtrar</button>
+  </div>
+
+  @if (loading) {
+    <div class="loading">Cargando países...</div>
+  }
+
+  @if (error) {
+    <div class="error">{{ error }}</div>
+  }
+
+  <div class="grid">
+    @for (pais of paises; track pais.names?.common) {
+      <div class="card">
+        <img [src]="pais.flag?.url_png" [alt]="pais.names?.common" class="bandera">
+        <div class="info">
+          <h3>{{ pais.names?.common }}</h3>
+          <p><strong>Capital:</strong> {{ pais.capitals?.[0]?.name || 'N/A' }}</p>
+          <p><strong>Región:</strong> {{ pais.region }}</p>
+          <p><strong>Población:</strong> {{ pais.population }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>

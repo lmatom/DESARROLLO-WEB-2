@@ -1,0 +1,10 @@
+{
+  "/countries": {
+    "target": "https://api.restcountries.com",
+    "secure": true,
+    "changeOrigin": true,
+    "headers": {
+      "Authorization": "Bearer rc_live_b823470ea7bf497ab0ab766a40efb263"
+    }
+  }
+}

@@ -1,1 +1,35 @@
-<p>pagina-busqueda works!</p>
+<div class="container">
+  <h1>🔍 Buscar País</h1>
+
+  <div class="search-box">
+    <input
+      type="text"
+      [(ngModel)]="termino"
+      placeholder="Escribe el nombre del país..."
+      (keyup.enter)="buscar()"
+    />
+    <button (click)="buscar()">Buscar</button>
+  </div>
+
+  @if (loading) {
+    <div class="loading">Buscando...</div>
+  }
+
+  @if (error) {
+    <div class="error">{{ error }}</div>
+  }
+
+  <div class="grid">
+    @for (pais of paises; track pais.names?.common) {
+      <div class="card">
+        <img [src]="pais.flag?.url_png" [alt]="pais.names?.common" class="bandera">
+        <div class="info">
+          <h3>{{ pais.names?.common }}</h3>
+          <p><strong>Capital:</strong> {{ pais.capitals?.[0]?.name || 'N/A' }}</p>
+          <p><strong>Región:</strong> {{ pais.region }}</p>
+          <p><strong>Población:</strong> {{ pais.population }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>
